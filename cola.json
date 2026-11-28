@@ -100,17 +100,21 @@
     "buffer": [
       {
         "canal": "instagram:skala_agenciamarketing",
-        "post_id": "6b0b53c75d4376bde3e22dd3"
+        "post_id": "6b0b53c75d4376bde3e22dd3",
+        "publicado_ahora": "2026-11-28T22:21:32.855Z"
       },
       {
         "canal": "facebook:SkalaMarketing",
-        "post_id": "6b0b53c7c2c05b6cf4a83a5f"
+        "post_id": "6b0b53c7c2c05b6cf4a83a5f",
+        "publicado_ahora": "2026-11-28T22:21:42.117Z"
       },
       {
         "canal": "tiktok:skala_agenciamark",
-        "post_id": "6b0b53c81a50ad405070bfd8"
+        "post_id": "6b0b53c81a50ad405070bfd8",
+        "publicado_ahora": "2026-11-28T22:21:52.357Z"
       }
     ],
-    "enviado_en": "2026-11-28T22:20:56.409Z"
+    "enviado_en": "2026-11-28T22:20:56.409Z",
+    "publicado_ahora": "2026-11-28T22:21:52.357Z"
   }
 ]
