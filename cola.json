@@ -96,6 +96,21 @@
     "pie": "📈 Caso real: así creció @surprises_peru con contenido orgánico.\n\n3 años de publicaciones y campañas, más de 26 mil seguidores y videos con más de 700 mil vistas. Más seguidores, más mensajes y más clientes, sin depender solo de anuncios.\n\n¿Quieres algo así para tu negocio? Comenta ORGÁNICO y te escribimos 👇\n\n#Skala #MarketingDigital #ContenidoOrgánico #CasoDeÉxito #Emprendedores #Lima #TikTokParaNegocios",
     "servicios": [],
     "aprobado": true,
-    "estado": "pendiente"
+    "estado": "en_buffer",
+    "buffer": [
+      {
+        "canal": "instagram:skala_agenciamarketing",
+        "post_id": "6b0b53c75d4376bde3e22dd3"
+      },
+      {
+        "canal": "facebook:SkalaMarketing",
+        "post_id": "6b0b53c7c2c05b6cf4a83a5f"
+      },
+      {
+        "canal": "tiktok:skala_agenciamark",
+        "post_id": "6b0b53c81a50ad405070bfd8"
+      }
+    ],
+    "enviado_en": "2026-11-28T22:20:56.409Z"
   }
 ]
